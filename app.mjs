@@ -8,8 +8,8 @@
 //   onInput(callback)      - run "callback" each time the player presses Enter
 // ------------------------------------------------------------
 
-import { startConsole, print, clear, onInput } from "./lib/console/console.mjs";
-
+import { startConsole, onInput } from "./lib/console/console.mjs";
+import { handleCommand } from "./commands/commandHandler.mjs"
 // Draw the console into the element with id="console" (look in index.html).
 startConsole("#console");
 
@@ -18,10 +18,6 @@ startConsole("#console");
 // INPUT: this function runs each time the player presses Enter.
 // "text" is what the player typed.
 // ------------------------------------------------------------
-
-function handleCommand(text) {
-    // Write your code here.
-}
 
 // Tell the console to call handleCommand() when the player presses Enter.
 onInput(handleCommand);
