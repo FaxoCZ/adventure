@@ -3,16 +3,17 @@
 //
 // The console library gives you 4 functions:
 //   startConsole(selector) - draw the console and the keyboard
-//   print(text)            - write one line to the console
+//   write(text)            - write one line to the console
 //   clear()                - remove all lines from the console
 //   onInput(callback)      - run "callback" each time the player presses Enter
 // ------------------------------------------------------------
 
-import { startConsole, onInput } from "./lib/console/console.mjs";
-import { handleCommand } from "./commands/commandHandler.mjs"
+import { startConsole, onInput, sleep } from "./lib/console/console.mjs";
+import { handleCommand } from "./commands/commandHandler.mjs";
+import { welcome } from "./lib/console/startup.mjs";
 // Draw the console into the element with id="console" (look in index.html).
 startConsole("#console");
-
+await welcome();
 
 // ------------------------------------------------------------
 // INPUT: this function runs each time the player presses Enter.
