@@ -33,20 +33,23 @@
                  You can put a picture inside, for example from assets/rooms/. -->
             <h3 class="stage-heading">Map</h3>
             <div id="room-map" class="stage-map">
-                <span class="placeholder">No map yet</span>
+                <span class="placeholderMap">No map yet</span>
             </div>
 
             <!-- The health of the player -->
             <h3 class="stage-heading">Health</h3>
             <p id="health" class="stage-health">
-                <span class="placeholder">No health yet</span>
+                <span class="placeholderHP">No health yet</span>
             </p>
 
             <!-- The things that the player carries -->
             <h3 class="stage-heading">Inventory</h3>
             <ul id="inventory" class="stage-inventory">
-                <li class="placeholder">Nothing yet</li>
+                <li class="placeholderInventory">Nothing yet</li>
             </ul>
+
+            <!-- /load opens this picker; it stays hidden in the page. -->
+            <input id="load-file" type="file" accept=".json,application/json" hidden>
 
         </aside>
 
