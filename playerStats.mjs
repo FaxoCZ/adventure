@@ -8,4 +8,4 @@ export class Player {
   }
 };
 
-export let Player1 = new Player("Yosef Mizrahi", 100, 5, 0, "Tel_Aviv"); 
+export let Player1 = new Player("Yosef Mizrahi", 100, 5, 0, "Tel Aviv"); 

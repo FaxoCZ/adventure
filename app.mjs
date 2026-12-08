@@ -32,13 +32,8 @@ onInput(handleCommand);
 document.querySelector("#load-file").addEventListener("change", async (event) => {
     const file = event.target.files[0];
     if (file) {
-        try {
-            await load(file);
-        } catch (error) {
-            console.error("Nepodařilo se načíst uloženou hru:", error);
-        }
+        await load(file);
     }
-    // Allow choosing the same save file again later.
     event.target.value = "";
 });
 

@@ -12,7 +12,6 @@ export function setValue()
 
 export async function load(file)
 {
-    // Without a File argument, open the browser's file picker.
     if (!file) {
         document.querySelector("#load-file")?.click();
         return;
