@@ -1,4 +1,4 @@
-# Adventure – starter kit
+# Adventure – textová hra
 
 A text adventure game in the browser. The page has a console window and a Czech (QWERTZ) on-screen keyboard. You can also type on your real keyboard.
 
@@ -9,6 +9,20 @@ The browser does not load JavaScript modules from a file on your disk (`file://.
 - **VS Code:** install the "Live Server" extension. Right-click `index.html` and choose "Open with Live Server".
 - **Node.js:** run `npx serve` in this folder. Then open the address that it shows.
 - **Python:** run `python3 -m http.server` in this folder. Then open http://localhost:8000.
+
+## Jak hrát
+
+Po spuštění se zobrazí krátký úvod. V konzoli piš příkazy začínající lomítkem:
+
+- `/help` – úplná nápověda; `/hrdina` nebo `/stats` – vlastnosti hrdiny.
+- `/mista` – známá místa; `/kam` – cesty z aktuálního místa.
+- `/jdi sever`, `/jdi východ` nebo `/jdi Jeruzalém` – přesun (fungují i zkratky `n`, `e`, `s`, `w`).
+- `/prozkoumej` a `/prozkoumej klíč` – okolí a popis předmětu.
+- `/seber medaile`, `/odloz medaile`, `/batoh` – práce s předměty. Batoh pojme tři věci.
+- `/povolani bojovnik`, `/povolani badatel` nebo `/povolani obchodnik` – volba počátečních vlastností.
+- `/save` – stažení uložené hry; `/load` – výběr a načtení uloženého JSON souboru.
+
+Svět obsahuje Tel Aviv, Jeruzalém a Věž. Předměty, jejich polohy, batoh i počet kroků se ukládají do save souboru.
 
 ## Files
 

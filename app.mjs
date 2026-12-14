@@ -8,7 +8,7 @@
 //   onInput(callback)      - run "callback" each time the player presses Enter
 // ------------------------------------------------------------
 
-import { startConsole, onInput, sleep } from "./lib/console/console.mjs";
+import { startConsole, onInput, write } from "./lib/console/console.mjs";
 import { handleCommand } from "./commands/commandHandler.mjs";
 import { welcome } from "./lib/console/startup.mjs";
 import { load, setValue } from "./savelogic/load.mjs";
@@ -32,7 +32,12 @@ onInput(handleCommand);
 document.querySelector("#load-file").addEventListener("change", async (event) => {
     const file = event.target.files[0];
     if (file) {
-        await load(file);
+        try {
+            await load(file);
+            write("Uložená hra byla načtena.");
+        } catch (error) {
+            write(`Načtení se nepodařilo: ${error.message}`);
+        }
     }
     event.target.value = "";
 });

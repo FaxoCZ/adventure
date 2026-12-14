@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="cs">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -31,21 +31,25 @@
 
             <!-- The map of the current room.
                  You can put a picture inside, for example from assets/rooms/. -->
-            <h3 class="stage-heading">Map</h3>
+            <h3 class="stage-heading">Mapa</h3>
             <div id="room-map" class="stage-map">
-                <span class="placeholderMap">No map yet</span>
+                <span class="placeholderMap">Mapa se načítá</span>
             </div>
 
+            <h3 class="stage-heading">Hrdina</h3>
+            <p id="stage-name" class="stage-detail">Poutník</p>
+            <p>Místo: <span id="stage-location">Tel Aviv</span></p>
+
             <!-- The health of the player -->
-            <h3 class="stage-heading">Health</h3>
+            <h3 class="stage-heading">Zdraví</h3>
             <p id="health" class="stage-health">
-                <span class="placeholderHP">No health yet</span>
+                100/100
             </p>
 
             <!-- The things that the player carries -->
-            <h3 class="stage-heading">Inventory</h3>
+            <h3 class="stage-heading">Batoh</h3>
             <ul id="inventory" class="stage-inventory">
-                <li class="placeholderInventory">Nothing yet</li>
+                <li class="placeholderInventory">Batoh je prázdný</li>
             </ul>
 
             <!-- /load opens this picker; it stays hidden in the page. -->

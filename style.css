@@ -121,6 +121,12 @@ body {
     color: var(--color-ink-red);
 }
 
+.stage-detail {
+    margin: 0 0 6px;
+    font-family: var(--font-title);
+    font-weight: 700;
+}
+
 /* Grey italic text that shows "there is nothing here yet" */
 .placeholder {
     font-size: 1.05rem;
